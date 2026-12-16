@@ -7,7 +7,7 @@ LOGO='''<svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64"
 
 def head(title,desc,fname,extra=''):
     url=SITE+('/' if fname=='index.html' else '/'+fname[:-5])
-    full=title if fname=='index.html' else title+' | Export Out of India'
+    full=title if fname=='index.html' else title+' | EOOI'
     return f'''<!DOCTYPE html>
 <html lang="en-IN">
 <head>
@@ -37,7 +37,7 @@ def header(active):
     cur=' aria-current="page"'
     items=''.join('<li><a href="%s"%s>%s</a></li>'%(h,cur if h==active else '',n) for n,h in NAV)
     return f'''<header class="site"><div class="container nav">
-<a class="brand" href="index.html" aria-label="Export Out of India home">{LOGO}<span class="w"><b>Export Out of India</b><i>by Conzapp</i></span></a>
+<a class="brand" href="index.html" aria-label="EOOI, Export Out of India, home">{LOGO}<span class="w"><b>EOOI</b><i>Export Out of India</i></span></a>
 <button class="burger" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
 <ul class="menu">{items}<li class="guest"><a class="signin" href="signin.html">Sign in</a></li><li class="acct"><a href="account.html">My account</a></li><li class="guest"><a class="btn btn-primary" href="signin.html#create">Get started</a></li></ul>
 </div></header>
@@ -48,12 +48,12 @@ def footer():
     return '''</main>
 <footer class="site"><div class="container">
 <div class="fgrid">
-<div class="fbrand"><b>Export Out of India</b><p>Premium export advisory for small and growing Indian enterprises. A Conzapp Technologies LLP initiative, Bhavnagar, Gujarat.</p></div>
+<div class="fbrand"><b>EOOI</b><p>Export Out of India. Export advisory for D2C brands and small exporters.</p></div>
 <div><h4>Advisory</h4><ul><li><a href="start-exporting.html">Start Exporting</a></li><li><a href="services.html">Services</a></li><li><a href="fta-tracker.html">FTA Tracker</a></li><li><a href="markets.html">Markets</a></li><li><a href="resources.html">Resources</a></li></ul></div>
 <div><h4>Company</h4><ul><li><a href="about.html">About</a></li><li><a href="contact.html">Contact</a></li><li><a href="legal.html">Privacy and disclaimer</a></li></ul></div>
 <div><h4>Official sources</h4><ul><li><a href="https://www.dgft.gov.in" rel="noopener" target="_blank">DGFT</a></li><li><a href="https://commerce.gov.in" rel="noopener" target="_blank">Department of Commerce</a></li><li><a href="https://www.indiantradeportal.in" rel="noopener" target="_blank">Indian Trade Portal</a></li></ul></div>
 </div>
-<div class="fbottom"><span>&copy; <span id="yr">2026</span> Conzapp Technologies LLP. Export Out of India is a Conzapp brand.</span><span>Information on this site is general guidance, not legal or tax advice.</span></div>
+<div class="fbottom"><span>&copy; <span id="yr">2026</span> EOOI (Export Out of India). All rights reserved.</span><span>Information on this site is general guidance, not legal or tax advice.</span></div>
 </div></footer>
 <script src="assets/main.js" defer></script>
 <script src="assets/auth.js" defer></script>

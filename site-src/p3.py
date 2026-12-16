@@ -98,7 +98,7 @@ def contact():
 </form>
 <div class="rv"><div class="card"><h3>What happens next</h3>
 <ol style="padding-left:1.2rem;color:var(--muted);margin:0"><li style="margin-bottom:.7rem">We review your enquiry and reply to confirm fit.</li><li style="margin-bottom:.7rem">A short call to understand product, markets and goals.</li><li>We recommend the Basics session or the Full Service retainer. Pricing is shown after you sign in.</li></ol></div>
-<div class="card" style="margin-top:1.2rem"><h3>Reach us</h3><p>Email: hello@exportoutofindia.com</p><p>Export Out of India, a Conzapp Technologies LLP initiative<br>Bhavnagar, Gujarat, India</p></div></div>
+<div class="card" style="margin-top:1.2rem"><h3>Reach us</h3><p>Email: hello@exportoutofindia.com</p><p>EOOI, Export Out of India<br>India</p></div></div>
 </div></div></section>
 '''
     write('contact.html','Contact','Contact Export Out of India, the export advisory for D2C brands and small exporters. Tell us your product and target markets.',body)
@@ -107,15 +107,15 @@ def legal():
     body=hero_page('Legal','Privacy and disclaimer.','Short and plain.')
     body+=f'''
 <section><div class="container prose">
-<h2>Who we are</h2><p>Export Out of India is a brand of Conzapp Technologies LLP, Bhavnagar, Gujarat, India.</p>
+<h2>Who we are</h2><p>EOOI (Export Out of India) is an export advisory brand operating in India.</p>
 <h2>General information only</h2><p>Content on this website, including trade agreement summaries, market briefings and checklists, is general information. It is not legal, tax, customs or regulatory advice. Trade agreements, tariffs and regulations change often. Information was last reviewed on {REVIEWED}. Verify current rules with official sources and qualified professionals before acting.</p>
 <h2>No guarantee of outcomes</h2><p>We do not guarantee customs clearance, regulatory approval, duty treatment, scheme eligibility, buyer orders or sales volumes.</p>
 <h2>Privacy</h2><p>This website does not use advertising cookies or trackers. The checklist on the Resources page stores your ticks in your own browser storage and does not send them to us. When you contact us we use the details you provide only to respond to your enquiry and to deliver services you request. We do not sell personal data. To ask us to delete your details, write to hello@exportoutofindia.com.</p>
 <h2>Third party links and fonts</h2><p>Pages load fonts from Google Fonts and link to official government websites. Those services have their own privacy practices.</p>
-<h2>Intellectual property</h2><p>Site content is owned by Conzapp Technologies LLP unless stated otherwise. Names of government bodies and agreements belong to their owners.</p>
+<h2>Intellectual property</h2><p>Site content is owned by EOOI unless stated otherwise. Names of government bodies and agreements belong to their owners.</p>
 </div></section>
 '''
-    write('legal.html','Privacy and disclaimer','Privacy notice and disclaimer for Export Out of India, a Conzapp Technologies LLP brand.',body)
+    write('legal.html','Privacy and disclaimer','Privacy notice and disclaimer for EOOI, Export Out of India.',body)
 
 def notfound():
     body='<section><div class="container" style="text-align:center;padding:5rem 0"><span class="eyebrow">404</span><h1>That page is not on the route.</h1><p style="color:var(--muted)">The page you are looking for has moved or does not exist.</p><div class="btn-row" style="justify-content:center"><a class="btn btn-primary" href="index.html">Go to home</a><a class="btn btn-dark" href="contact.html">Contact us</a></div></div></section>'

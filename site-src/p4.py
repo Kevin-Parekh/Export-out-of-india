@@ -8,7 +8,7 @@ def photo(slot,alt,cls='',cap=''):
             return '<figure class="photo %s"><img src="%s" alt="%s" loading="lazy" decoding="async">%s</figure>'%(cls,f,alt,c)
     return ''
 
-ORG={"@context":"https://schema.org","@type":["Organization","ProfessionalService"],"@id":SITE+"/#org","name":"Export Out of India","alternateName":"Export Out of India by Conzapp","url":SITE+"/","logo":SITE+"/favicon.svg","description":"Export advisory for D2C brands and small exporters in India, from the team behind the CZTL export brand. Registrations, remittances, couriers, FTAs and first shipment support.","parentOrganization":{"@type":"Organization","name":"Conzapp Technologies LLP","address":{"@type":"PostalAddress","addressLocality":"Bhavnagar","addressRegion":"Gujarat","addressCountry":"IN"}},"areaServed":"IN","knowsAbout":["Export from India","IEC registration","AD code","Courier exports","EDPMS","FIRC","Free trade agreements","D2C exports","Amazon Global Selling"],"sameAs":[]}
+ORG={"@context":"https://schema.org","@type":["Organization","ProfessionalService"],"@id":SITE+"/#org","name":"Export Out of India","alternateName":"EOOI","url":SITE+"/","logo":SITE+"/favicon.svg","description":"Export advisory for D2C brands and small exporters in India, from the team behind the CZTL export brand. Registrations, remittances, couriers, FTAs and first shipment support.","areaServed":"IN","knowsAbout":["Export from India","IEC registration","AD code","Courier exports","EDPMS","FIRC","Free trade agreements","D2C exports","Amazon Global Selling"],"sameAs":[]}
 WEB={"@context":"https://schema.org","@type":"WebSite","@id":SITE+"/#site","url":SITE+"/","name":"Export Out of India","publisher":{"@id":SITE+"/#org"},"inLanguage":"en-IN"}
 
 # ------------------------------------------------------------ HOME
@@ -120,7 +120,7 @@ def index():
 </div></section>
 {cta('Ready to export properly?','Create a free account to see our plans, or tell us about your product and we will point you to the right first step.')}
 '''
-    write('index.html','Export Out of India: Export Advisory for D2C Brands and Small Exporters','Export advisory for D2C brands and small exporters in India, by the team behind the CZTL global brand. IEC, AD code, courier exports, EDPMS, remittances and FTAs.',body,ld=[ORG,WEB,faq_ld(HOME_FAQ)])
+    write('index.html','EOOI, Export Out of India: Export Advisory for D2C Brands and Small Exporters','Export advisory for D2C brands and small exporters in India, by the team behind the CZTL global brand. IEC, AD code, courier exports, EDPMS, remittances and FTAs.',body,ld=[ORG,WEB,faq_ld(HOME_FAQ)])
 
 # ------------------------------------------------------------ SERVICES
 SV_FAQ=[
@@ -207,7 +207,7 @@ def start():
 
 # ------------------------------------------------------------ ABOUT
 AB_FAQ=[
-("Who is behind Export Out of India?","Export Out of India is an advisory brand of Conzapp Technologies LLP. It is run by the team behind CZTL, a D2C export brand that began as a small exporter from a small district in Maharashtra and now sells globally."),
+("Who is behind Export Out of India?","Export Out of India (EOOI) is an export advisory brand. It is run by the team behind CZTL, a D2C export brand that began as a small exporter from a small district in Maharashtra and now sells globally."),
 ("Where does CZTL sell?","CZTL sells through global marketplaces including Amazon, Etsy, Lazada and Walmart."),
 ("Why do you advise on EDPMS closure?","Because we had to close our own entries. It was one of the hardest parts of our journey, and we built a method for reconciling payments to shipping bills that we now use for clients."),
 ("Are you a law firm or a CA firm?","No. We are practising exporters who advise on process. For legal or tax opinions we recommend you work with a qualified professional."),
