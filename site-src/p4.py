@@ -8,7 +8,7 @@ def photo(slot,alt,cls='',cap=''):
             return '<figure class="photo %s"><img src="%s" alt="%s" loading="lazy" decoding="async">%s</figure>'%(cls,f,alt,c)
     return ''
 
-ORG={"@context":"https://schema.org","@type":["Organization","ProfessionalService"],"@id":SITE+"/#org","name":"Export Out of India","alternateName":"EOOI","url":SITE+"/","logo":SITE+"/favicon.svg","description":"Export advisory for D2C brands and small exporters in India, from the team behind the CZTL export brand. Registrations, remittances, couriers, FTAs and first shipment support.","areaServed":"IN","knowsAbout":["Export from India","IEC registration","AD code","Courier exports","EDPMS","FIRC","Free trade agreements","D2C exports","Amazon Global Selling"],"sameAs":[]}
+ORG={"@context":"https://schema.org","@type":["Organization","ProfessionalService"],"@id":SITE+"/#org","name":"Export Out of India","alternateName":"EOOI","url":SITE+"/","logo":SITE+"/favicon.svg","description":"Export advisory for D2C brands and small exporters in India, from a team that runs its own global D2C export brand. Registrations, remittances, couriers, FTAs and first shipment support.","areaServed":"IN","knowsAbout":["Export from India","IEC registration","AD code","Courier exports","EDPMS","FIRC","Free trade agreements","D2C exports","Amazon Global Selling"],"sameAs":[]}
 WEB={"@context":"https://schema.org","@type":"WebSite","@id":SITE+"/#site","url":SITE+"/","name":"Export Out of India","publisher":{"@id":SITE+"/#org"},"inLanguage":"en-IN"}
 
 # ------------------------------------------------------------ HOME
@@ -120,7 +120,7 @@ def index():
 </div></section>
 {cta('Ready to export properly?','Create a free account to see our plans, or tell us about your product and we will point you to the right first step.')}
 '''
-    write('index.html','EOOI, Export Out of India: Export Advisory for D2C Brands and Small Exporters','Export advisory for D2C brands and small exporters in India, by the team behind the CZTL global brand. IEC, AD code, courier exports, EDPMS, remittances and FTAs.',body,ld=[ORG,WEB,faq_ld(HOME_FAQ)])
+    write('index.html','EOOI, Export Out of India: Export Advisory for D2C Brands and Small Exporters','Export advisory for D2C brands and small exporters in India, by a team that runs its own global D2C brand. IEC, AD code, courier exports, EDPMS, remittances and FTAs.',body,ld=[ORG,WEB,faq_ld(HOME_FAQ)])
 
 # ------------------------------------------------------------ SERVICES
 SV_FAQ=[
@@ -207,20 +207,20 @@ def start():
 
 # ------------------------------------------------------------ ABOUT
 AB_FAQ=[
-("Who is behind Export Out of India?","Export Out of India (EOOI) is an export advisory brand. It is run by the team behind CZTL, a D2C export brand that began as a small exporter from a small district in Maharashtra and now sells globally."),
-("Where does CZTL sell?","CZTL sells through global marketplaces including Amazon, Etsy, Lazada and Walmart."),
+("Who is behind Export Out of India?","Export Out of India (EOOI) is an export advisory brand. It is run by a team that runs its own D2C export brand, which began as a small exporter from a small district in Maharashtra and now sells globally."),
+("Where do we sell?","Our brand sells through global marketplaces including Amazon, Etsy, Lazada and Walmart."),
 ("Why do you advise on EDPMS closure?","Because we had to close our own entries. It was one of the hardest parts of our journey, and we built a method for reconciling payments to shipping bills that we now use for clients."),
 ("Are you a law firm or a CA firm?","No. We are practising exporters who advise on process. For legal or tax opinions we recommend you work with a qualified professional."),
 ]
 def about():
     ph=''.join([photo('about-1','Our team packing orders for export','',''),photo('about-2','Export parcels ready for the courier','',''),photo('about-3','Our products shipped to customers abroad','','')])
     abt='<section><div class="container"><div class="photos rv">%s</div></div></section>'%ph if ph else ''
-    body=hero_page('About us','We began where you are.','Export Out of India is built on the CZTL journey: from a small exporter in a small district to a global D2C brand.')
+    body=hero_page('About us','We began where you are.','Export Out of India is built on our own journey: from a small exporter in a small district to a global D2C brand.')
     body+=f'''
 <section><div class="container"><div class="split">
 <div class="rv"><span class="eyebrow">Our story</span><h2>A small district. A big idea.</h2>
 <p><strong>We started as small exporters from a small district in Maharashtra.</strong> There was no export ecosystem around us, no advisor down the road and no playbook. We learned each step the hard way: registrations, bank approvals, courier partners, customs filings and buyer after buyer.</p>
-<p>Slowly we expanded our exports across the world. Along the way we stopped being only a supplier and built a global brand of our own D2C products, CZTL. Today we sell directly to customers through Amazon, Etsy, Lazada, Walmart and other marketplaces globally.</p></div>
+<p>Slowly we expanded our exports across the world. Along the way we stopped being only a supplier and built a global brand of our own D2C products. Today we sell directly to customers through Amazon, Etsy, Lazada, Walmart and other marketplaces globally.</p></div>
 <div class="card rv"><h3>Where we sell today</h3><ul class="ticks"><li>Amazon</li><li>Etsy</li><li>Walmart</li><li>Lazada</li><li>Other global marketplaces</li></ul></div>
 </div></div></section>
 {abt}<section class="alt"><div class="container"><div class="sec-head rv"><span class="eyebrow">The hard part</span><h2>Closing EDPMS, and taking on the rules.</h2></div>
@@ -235,7 +235,7 @@ def about():
 {cta('Let us help you start.','Create a free account to see our plans.')}
 '''
     about_ld={"@context":"https://schema.org","@type":"AboutPage","name":"About Export Out of India","mainEntity":{"@id":SITE+"/#org"}}
-    write('about.html','About Us: From Small Exporter to Global D2C Brand','The CZTL story: from a small exporter in Maharashtra to a global D2C brand on Amazon, Etsy, Lazada and Walmart. Now advising D2C brands and small exporters.',body,ld=[ORG,about_ld,faq_ld(AB_FAQ),crumb('About','about.html')])
+    write('about.html','About Us: From Small Exporter to Global D2C Brand','Our story: from a small exporter in Maharashtra to a global D2C brand on Amazon, Etsy, Lazada and Walmart. Now advising D2C brands and small exporters.',body,ld=[ORG,about_ld,faq_ld(AB_FAQ),crumb('About','about.html')])
 
 # ------------------------------------------------------------ AUTH PAGES
 def signin():
