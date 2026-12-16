@@ -21,6 +21,8 @@ HOME_FAQ=[
 ("What is EDPMS and why does it matter?","EDPMS is the RBI system that tracks export payments against shipping bills. Each shipping bill must be matched with an inward remittance and closed. Open entries cause bank queries and can block future transactions, so reconciliation needs regular attention."),
 ]
 def index():
+    ph=''.join([photo('guide-1','Labelling export cartons','',''),photo('guide-2','Parcels on a courier dispatch shelf','',''),photo('guide-3','Reviewing invoices and a packing list','','')])
+    strip='<section class="alt"><div class="container"><div class="photos rv">%s</div><p class="stuck-note" style="margin-top:.8rem">Illustrative images.</p></div></section>'%ph if ph else ''
     body=f'''
 <section class="hero2"><div class="container">
 <div><span class="eyebrow">For D2C brands exporting for the first time</span>
@@ -55,6 +57,7 @@ def index():
 </tbody></table></div>
 <p class="warnline rv">The rules are manageable. Doing them in the wrong order is what costs first time exporters months.</p>
 </div></section>
+{strip}
 
 <section class="alt"><div class="container">
 <div class="sec-head rv"><span class="eyebrow">Who we work with</span><h2>Built for two kinds of exporter.</h2></div>
