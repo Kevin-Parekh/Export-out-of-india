@@ -107,15 +107,15 @@ def legal():
     body=hero_page('Legal','Privacy and disclaimer.','Short and plain.')
     body+=f'''
 <section><div class="container prose">
-<h2>Who we are</h2><p>EOOI (Export Out of India) is an export advisory brand operating in India.</p>
+<h2>Who we are</h2><p>EOOI (Export Out of India) is operated by CZTL, India.</p>
 <h2>General information only</h2><p>Content on this website, including trade agreement summaries, market briefings and checklists, is general information. It is not legal, tax, customs or regulatory advice. Trade agreements, tariffs and regulations change often. Information was last reviewed on {REVIEWED}. Verify current rules with official sources and qualified professionals before acting.</p>
 <h2>No guarantee of outcomes</h2><p>We do not guarantee customs clearance, regulatory approval, duty treatment, scheme eligibility, buyer orders or sales volumes.</p>
 <h2>Privacy</h2><p>This website does not use advertising cookies or trackers. The checklist on the Resources page stores your ticks in your own browser storage and does not send them to us. When you contact us we use the details you provide only to respond to your enquiry and to deliver services you request. We do not sell personal data. To ask us to delete your details, write to hello@exportoutofindia.com.</p>
 <h2>Third party links and fonts</h2><p>Pages load fonts from Google Fonts and link to official government websites. Those services have their own privacy practices.</p>
-<h2>Intellectual property</h2><p>Site content is owned by EOOI unless stated otherwise. Names of government bodies and agreements belong to their owners.</p>
+<h2>Intellectual property</h2><p>Site content is owned by CZTL unless stated otherwise. Names of government bodies and agreements belong to their owners.</p>
 </div></section>
 '''
-    write('legal.html','Privacy and disclaimer','Privacy notice and disclaimer for EOOI, Export Out of India.',body)
+    write('legal.html','Privacy and disclaimer','Privacy notice and disclaimer for EOOI, Export Out of India, operated by CZTL.',body)
 
 def notfound():
     body='<section><div class="container" style="text-align:center;padding:5rem 0"><span class="eyebrow">404</span><h1>That page is not on the route.</h1><p style="color:var(--muted)">The page you are looking for has moved or does not exist.</p><div class="btn-row" style="justify-content:center"><a class="btn btn-primary" href="index.html">Go to home</a><a class="btn btn-dark" href="contact.html">Contact us</a></div></div></section>'
