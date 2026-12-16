@@ -90,3 +90,14 @@ INSERT INTO plans (id, name, tagline, price_inr, billing, price_note, features, 
  '["4 hours of support and advice each month","Advisory on setting up licences and registrations, including IEC and Port Code registration","Bank accounts and navigating remittances","Courier partner selection and set up","Support for your first shipment"]',
  'Registration fees payable to government agencies or other partners are charged on actuals.',
  2);
+
+-- Password reset (added later; safe to run on its own)
+CREATE TABLE IF NOT EXISTS reset_requests (
+  id         INTEGER PRIMARY KEY AUTOINCREMENT,
+  user_id    INTEGER NOT NULL REFERENCES users(id) ON DELETE CASCADE,
+  created_at INTEGER NOT NULL,
+  token_hash TEXT,
+  expires_at INTEGER,
+  used_at    INTEGER
+);
+CREATE INDEX IF NOT EXISTS idx_reset_token ON reset_requests(token_hash);

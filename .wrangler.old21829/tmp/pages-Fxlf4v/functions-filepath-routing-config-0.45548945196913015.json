@@ -1,0 +1,77 @@
+{
+  "routes": [
+    {
+      "routePath": "/api/admin/overview",
+      "mountPath": "/api/admin",
+      "method": "GET",
+      "module": [
+        "api/admin/overview.js:onRequestGet"
+      ]
+    },
+    {
+      "routePath": "/api/admin/status",
+      "mountPath": "/api/admin",
+      "method": "POST",
+      "module": [
+        "api/admin/status.js:onRequestPost"
+      ]
+    },
+    {
+      "routePath": "/api/enquiry",
+      "mountPath": "/api",
+      "method": "POST",
+      "module": [
+        "api/enquiry.js:onRequestPost"
+      ]
+    },
+    {
+      "routePath": "/api/login",
+      "mountPath": "/api",
+      "method": "POST",
+      "module": [
+        "api/login.js:onRequestPost"
+      ]
+    },
+    {
+      "routePath": "/api/logout",
+      "mountPath": "/api",
+      "method": "POST",
+      "module": [
+        "api/logout.js:onRequestPost"
+      ]
+    },
+    {
+      "routePath": "/api/me",
+      "mountPath": "/api",
+      "method": "GET",
+      "module": [
+        "api/me.js:onRequestGet"
+      ]
+    },
+    {
+      "routePath": "/api/plans",
+      "mountPath": "/api",
+      "method": "GET",
+      "module": [
+        "api/plans.js:onRequestGet"
+      ]
+    },
+    {
+      "routePath": "/api/request",
+      "mountPath": "/api",
+      "method": "POST",
+      "module": [
+        "api/request.js:onRequestPost"
+      ]
+    },
+    {
+      "routePath": "/api/signup",
+      "mountPath": "/api",
+      "method": "POST",
+      "module": [
+        "api/signup.js:onRequestPost"
+      ]
+    }
+  ],
+  "baseURL": "/"
+}

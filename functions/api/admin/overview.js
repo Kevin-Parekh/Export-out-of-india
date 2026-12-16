@@ -11,6 +11,9 @@ export async function onRequestGet(context) {
       ORDER BY r.created_at DESC LIMIT 200`
   ).all()).results;
   const enquiries = (await db.prepare('SELECT * FROM enquiries ORDER BY created_at DESC LIMIT 200').all()).results;
+  const resets = (await db.prepare(
+    `SELECT r.id, r.created_at, r.expires_at, u.name, u.email, u.company FROM reset_requests r JOIN users u ON u.id = r.user_id WHERE r.used_at IS NULL ORDER BY r.created_at DESC LIMIT 50`
+  ).all()).results;
   const counts = await db.prepare('SELECT (SELECT COUNT(*) FROM users) AS users, (SELECT COUNT(*) FROM plan_requests) AS requests, (SELECT COUNT(*) FROM enquiries) AS enquiries').first();
-  return json({ counts, requests, enquiries });
+  return json({ counts, requests, enquiries, resets });
 }

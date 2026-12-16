@@ -448,3 +448,20 @@ footer.site{padding:2.4rem 0 1.4rem}
 .card{padding:1.4rem}.panel{padding:1.8rem}.plan{padding:1.8rem}.fta{padding:1.4rem}
 .grid{gap:1.1rem}
 @media(max-width:640px){section{padding:1.8rem 0}.page-hero{padding:1.6rem 0 1.5rem}.cta{padding:1.5rem}}
+
+/* Brand tiles and tight sections */
+section.tight{padding:1.4rem 0 !important}
+.bandx{background:var(--stone,#F5F4F1);border-top:1px solid #E1DED6;border-bottom:1px solid #E1DED6}
+.bandlab{margin:0 0 .8rem;font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;color:#6b6a66;text-align:center}
+.brands{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(6,1fr);gap:.7rem}
+.brand{display:flex;align-items:center;justify-content:center;gap:.5rem;min-height:58px;padding:.6rem .8rem;background:#fff;border:1px solid #E1DED6;border-radius:4px;font-size:1rem;color:#14161A}
+.brand img{display:block;height:26px;width:auto}
+.brand b{font-family:Inter,system-ui,sans-serif;font-weight:700;letter-spacing:-.01em}
+.wm-amazon{font-size:1.25rem;color:#232F3E;font-weight:800;letter-spacing:-.03em;border-bottom:3px solid #FF9900;line-height:1}
+.wm-walmart{color:#0071CE}
+.wm-lazada{font-size:1.2rem;color:#0F146D;font-weight:800;letter-spacing:-.02em}
+.card .brands{grid-template-columns:repeat(2,1fr)}
+@media(max-width:900px){.brands{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:480px){.brands{grid-template-columns:repeat(2,1fr)}}
+.revealbox{display:flex;gap:.5rem;flex-wrap:wrap;align-items:center}
+.revealbox input{flex:1;min-width:220px;font-size:.8rem}

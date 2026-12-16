@@ -8,6 +8,23 @@ def photo(slot,alt,cls='',cap=''):
             return '<figure class="photo %s"><img src="%s" alt="%s" loading="lazy" decoding="async">%s</figure>'%(cls,f,alt,c)
     return ''
 
+
+BRANDS=[('amazon','Amazon',None),('walmart','Walmart',None),('etsy','Etsy','etsy'),('shopify','Shopify','shopify'),('lazada','Lazada',None),('zoho','Zoho Commerce','zoho')]
+def brandrow(cls=''):
+    out=[]
+    for slug,name,ic in BRANDS:
+        f=None
+        for ext in ('svg','png','webp'):
+            if os.path.exists(os.path.join(OUT,'img/brands/%s.%s'%(slug,ext))): f='img/brands/%s.%s'%(slug,ext);break
+        if f and slug in ('etsy','shopify','zoho'):
+            inner='<img src="%s" alt="" width="26" height="26" loading="lazy"><b>%s</b>'%(f,name)
+        elif f:
+            inner='<img src="%s" alt="%s" height="26" loading="lazy">'%(f,name)
+        else:
+            inner='<b class="wm wm-%s">%s</b>'%(slug,name.lower() if slug in ('amazon','lazada') else name)
+        out.append('<li class="brand">%s</li>'%inner)
+    return '<ul class="brands %s" aria-label="Marketplaces and stores where our brand sells">%s</ul>'%(cls,''.join(out))
+
 ORG={"@context":"https://schema.org","@type":["Organization","ProfessionalService"],"@id":SITE+"/#org","name":"Export Out of India","alternateName":"EOOI","url":SITE+"/","logo":SITE+"/favicon.svg","description":"Export advisory for D2C brands and small exporters in India, from a team that runs its own global D2C export brand. Registrations, remittances, couriers, FTAs and first shipment support.","areaServed":"IN","knowsAbout":["Export from India","IEC registration","AD code","Courier exports","EDPMS","FIRC","Free trade agreements","D2C exports","Amazon Global Selling"],"sameAs":[]}
 WEB={"@context":"https://schema.org","@type":"WebSite","@id":SITE+"/#site","url":SITE+"/","name":"Export Out of India","publisher":{"@id":SITE+"/#org"},"inLanguage":"en-IN"}
 
@@ -22,14 +39,14 @@ HOME_FAQ=[
 ]
 def index():
     ph=''.join([photo('guide-1','Labelling export cartons','',''),photo('guide-2','Parcels on a courier dispatch shelf','',''),photo('guide-3','Reviewing invoices and a packing list','','')])
-    strip='<section class="alt"><div class="container"><div class="photos rv">%s</div><p class="stuck-note" style="margin-top:.8rem">Illustrative images.</p></div></section>'%ph if ph else ''
+    strip='<section class="alt tight"><div class="container"><div class="photos rv">%s</div></div></section>'%ph if ph else ''
     body=f'''
 <section class="hero2"><div class="container">
 <div><span class="eyebrow">For D2C brands exporting for the first time</span>
 <h1>Selling abroad for the first time? Start in the right order.</h1>
 <p class="lead">Exporting is not domestic shipping at a bigger scale. It is a chain of registrations, bank approvals, customs filings and payment reconciliation, each depending on the last. We are working exporters who guide first timers through it.</p>
 <div class="btn-row"><a class="btn btn-primary" href="signin.html#create">Create a free account</a><a class="btn btn-ghost-light" href="start-exporting.html">Read the Start Exporting guide</a></div>
-<div class="trust"><span>Run by working exporters</span><span>Amazon, Etsy, Walmart, Lazada</span><span>FTA aware</span></div></div>
+<div class="trust"><span>Run by working exporters</span><span>Amazon, Etsy, Walmart, Shopify</span><span>FTA aware</span></div></div>
 <aside aria-label="Before your first parcel">{photo('hero','Packing an export parcel for an overseas customer','hero-ph')}
 <div class="firstlist"><h3>Before your first parcel</h3><ol><li>IEC from DGFT, GST and LUT</li><li>Current account and AD code linked at the port</li><li>Courier or freight route, and customs filing</li><li>Destination duty, labelling and product rules</li><li>Payment realised and shipment closed in EDPMS</li></ol></div></aside></div></section>
 
@@ -37,6 +54,7 @@ def index():
 <p class="statement rv">India exports <em>$441.78 billion</em> of goods, yet cross border e-commerce is still a sliver of it. The gap is not demand. It is <em>know how.</em></p>
 </div></section>
 
+<section class="tight bandx"><div class="container"><p class="bandlab rv">Our own brand sells on</p>{brandrow("rv")}</div></section>
 <section><div class="container"><div class="stats rv">
 <div class="stat"><b>$441.78B</b><span>Merchandise exports, FY2025-26</span><small>Source: Amazon India export guide, July 2026</small></div>
 <div class="stat"><b>$200B</b><span>E-commerce export target by 2030</span><small>Source: Amazon India export guide, July 2026</small></div>
@@ -128,6 +146,8 @@ SV_FAQ=[
 ("What does the Full Service Retainer cover?","Four hours of support and advice each month. It covers advisory on setting up licences, navigating remittances, bank accounts, IEC and port code registration, choosing a courier partner and support for your first shipment."),
 ("Are government fees included?","No. Registration fees payable to government agencies or other partners are charged on actuals."),
 ("Where can I see the pricing?","Pricing is shown after you create a free account and sign in. You can then request a plan from your account page."),
+("Are you a CA firm?","No. We are not a CA firm. We have a network of the right teams who can help and guide you where you need them."),
+("Can you help ship my first shipment?","In some cases, yes. We can help ship your first shipment through our account. This depends on your product and its compliance, and we confirm it with you during onboarding."),
 ("Do you take payments on the website?","Not yet. Requesting a plan registers your interest. We then contact you to confirm scope and share payment details."),
 ]
 def services():
@@ -138,10 +158,11 @@ def services():
 <div class="plan rv"><h3>Export Basics Session</h3><p class="sub">One hour, face to face.</p>{lock}
 <ul class="ticks"><li>How exports work, end to end</li><li>The compliances required for your product and markets</li><li>Your questions answered</li><li>A written list of next steps</li></ul><p class="fine">Best for founders deciding whether and how to start.</p><a class="btn btn-dark" href="signin.html#create">Sign up to view pricing</a></div>
 <div class="plan feat rv"><span class="flag">Most complete</span><h3>Full Service Retainer</h3><p class="sub">Monthly support and advice, on retainer.</p>{lock}
-<ul class="ticks"><li>Four hours of support and advice every month</li><li>Advisory on setting up licences and registrations</li><li>IEC and Port Code registration guidance</li><li>Bank accounts and navigating remittances</li><li>Courier partner selection and set up</li><li>Support for your first shipment</li></ul><p class="fine">Registration fees payable to government agencies or other partners are charged on actuals.</p><a class="btn btn-primary" href="signin.html#create">Sign up to view pricing</a></div>
+<ul class="ticks"><li>Four hours of support and advice every month</li><li>Advisory on setting up licences and registrations</li><li>IEC and Port Code registration guidance</li><li>Bank accounts and navigating remittances</li><li>Courier partner selection and set up</li><li>Support for your first shipment, and in some cases shipping it through our account</li></ul><p class="fine">Registration fees payable to government agencies or other partners are charged on actuals.</p><a class="btn btn-primary" href="signin.html#create">Sign up to view pricing</a></div>
 </div></div></section>
 <section class="alt"><div class="container"><div class="sec-head rv"><span class="eyebrow">How it works</span><h2>From sign up to start.</h2></div>
 <div class="grid g3"><div class="card rv"><h4>1. Create an account</h4><p>Free. Tell us about your business and what you sell.</p></div><div class="card rv"><h4>2. Choose a plan</h4><p>See pricing, pick a plan and request it from your account.</p></div><div class="card rv"><h4>3. We confirm and begin</h4><p>We contact you to confirm scope, share payment details and schedule your first session.</p></div></div></div></section>
+<section class="alt"><div class="container"><div class="sec-head rv"><span class="eyebrow">Good to know</span><h2>Who does what.</h2></div><div class="grid g2"><div class="card rv"><h4>We are not a CA firm</h4><p>We advise on the export journey from our own experience. For accounting, tax and other specialist work, we have a network of the right teams who can help and guide you.</p></div><div class="card rv"><h4>Your first shipment</h4><p>In some cases we can help ship your first shipment through our account. It depends on your product and its compliance, and we confirm it with you during onboarding.</p></div></div></div></section>
 <section><div class="container"><div class="sec-head rv"><span class="eyebrow">FAQ</span><h2>About our plans.</h2></div><div class="faq-wrap rv">{faq_html(SV_FAQ)}</div></div></section>
 {cta()}
 '''
@@ -208,7 +229,7 @@ def start():
 # ------------------------------------------------------------ ABOUT
 AB_FAQ=[
 ("Who is behind Export Out of India?","Export Out of India (EOOI) is an export advisory brand. It is run by a team that runs its own D2C export brand, which began as a small exporter from a small district in Maharashtra and now sells globally."),
-("Where do we sell?","Our brand sells through global marketplaces including Amazon, Etsy, Lazada and Walmart."),
+("Where do we sell?","Our brand sells through global marketplaces including Amazon, Etsy, Lazada and Walmart, and on our own Shopify and Zoho Commerce stores."),
 ("Why do you advise on EDPMS closure?","Because we had to close our own entries. It was one of the hardest parts of our journey, and we built a method for reconciling payments to shipping bills that we now use for clients."),
 ("Are you a law firm or a CA firm?","No. We are practising exporters who advise on process. For legal or tax opinions we recommend you work with a qualified professional."),
 ]
@@ -220,8 +241,8 @@ def about():
 <section><div class="container"><div class="split">
 <div class="rv"><span class="eyebrow">Our story</span><h2>A small district. A big idea.</h2>
 <p><strong>We started as small exporters from a small district in Maharashtra.</strong> There was no export ecosystem around us, no advisor down the road and no playbook. We learned each step the hard way: registrations, bank approvals, courier partners, customs filings and buyer after buyer.</p>
-<p>Slowly we expanded our exports across the world. Along the way we stopped being only a supplier and built a global brand of our own D2C products. Today we sell directly to customers through Amazon, Etsy, Lazada, Walmart and other marketplaces globally.</p></div>
-<div class="card rv"><h3>Where we sell today</h3><ul class="ticks"><li>Amazon</li><li>Etsy</li><li>Walmart</li><li>Lazada</li><li>Other global marketplaces</li></ul></div>
+<p>Slowly we expanded our exports across the world. Along the way we stopped being only a supplier and built a global brand of our own D2C products. Today we sell directly to customers through Amazon, Etsy, Lazada, Walmart, Shopify, Zoho Commerce and other marketplaces globally.</p></div>
+<div class="card rv"><h3>Where we sell today</h3><p style="color:var(--muted);margin:.2rem 0 1rem">Our own brand sells directly to customers on these marketplaces and stores.</p>{brandrow()}</div>
 </div></div></section>
 {abt}<section class="alt"><div class="container"><div class="sec-head rv"><span class="eyebrow">The hard part</span><h2>Closing EDPMS, and taking on the rules.</h2></div>
 <div class="grid g2">
@@ -235,7 +256,7 @@ def about():
 {cta('Let us help you start.','Create a free account to see our plans.')}
 '''
     about_ld={"@context":"https://schema.org","@type":"AboutPage","name":"About Export Out of India","mainEntity":{"@id":SITE+"/#org"}}
-    write('about.html','About Us: From Small Exporter to Global D2C Brand','Our story: from a small exporter in Maharashtra to a global D2C brand on Amazon, Etsy, Lazada and Walmart. Now advising D2C brands and small exporters.',body,ld=[ORG,about_ld,faq_ld(AB_FAQ),crumb('About','about.html')])
+    write('about.html','About Us: From Small Exporter to Global D2C Brand','Our story: from a small exporter in Maharashtra to a global D2C brand on Amazon, Etsy, Lazada, Walmart, Shopify and Zoho Commerce. Now advising D2C brands and small exporters.',body,ld=[ORG,about_ld,faq_ld(AB_FAQ),crumb('About','about.html')])
 
 # ------------------------------------------------------------ AUTH PAGES
 def signin():
@@ -246,7 +267,19 @@ def signin():
 <div><label for="le">Email</label><input id="le" name="email" type="email" required autocomplete="email"></div>
 <div><label for="lp">Password</label><input id="lp" name="password" type="password" required autocomplete="current-password"></div>
 <button class="btn btn-primary" type="submit" style="justify-content:center">Sign in</button>
-<p class="msg" id="loginMsg" hidden role="alert"></p></form>
+<p class="msg" id="loginMsg" hidden role="alert"></p><p style="margin:.2rem 0 0"><a href="#forgot" id="forgotLink">Forgot password?</a></p></form>
+<form class="form" id="forgotForm" hidden novalidate>
+<h3 style="margin:0">Reset your password</h3><p style="color:var(--muted);margin:0">Enter your account email. Our team will send you a one time reset link.</p>
+<input class="hp" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+<div><label for="fe">Email</label><input id="fe" name="email" type="email" required autocomplete="email"></div>
+<button class="btn btn-primary" type="submit" style="justify-content:center">Request reset link</button>
+<p class="msg" id="forgotMsg" hidden role="status"></p><p style="margin:.2rem 0 0"><a href="#" id="backLogin">Back to sign in</a></p></form>
+<form class="form" id="resetForm" hidden novalidate>
+<h3 style="margin:0">Choose a new password</h3>
+<div><label for="rp">New password (10 characters or more)</label><input id="rp" name="password" type="password" required minlength="10" autocomplete="new-password"></div>
+<div><label for="rp2">Confirm new password</label><input id="rp2" name="password2" type="password" required autocomplete="new-password"></div>
+<button class="btn btn-primary" type="submit" style="justify-content:center">Set new password</button>
+<p class="msg" id="resetMsg" hidden role="alert"></p></form>
 <form class="form" id="signupForm" hidden novalidate>
 <input class="hp" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
 <div><label for="sn">Your name</label><input id="sn" name="name" required autocomplete="name"></div>
@@ -276,6 +309,7 @@ def admin():
     body='''
 <section><div class="container" id="admin"><span class="eyebrow">Admin</span><h1>Requests and enquiries</h1><p id="counts" style="color:var(--muted)"></p>
 <h2>Plan requests</h2><div class="table-wrap"><table><thead><tr><th>Date</th><th>Person</th><th>Company</th><th>Plan</th><th>Status</th></tr></thead><tbody id="reqRows"></tbody></table></div>
+<h2 style="margin-top:3rem">Password reset requests</h2><div class="table-wrap"><table><thead><tr><th>Date</th><th>Person</th><th>Reset link</th></tr></thead><tbody id="rstRows"></tbody></table></div>
 <h2 style="margin-top:3rem">Enquiries</h2><div class="table-wrap"><table><thead><tr><th>Date</th><th>Person</th><th>Company</th><th>Details</th></tr></thead><tbody id="enqRows"></tbody></table></div>
 </div></section>'''
     write('admin.html','Admin','Admin.',body,noindex=True)
