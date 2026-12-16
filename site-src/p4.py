@@ -1,5 +1,12 @@
 from base import *
-import json
+import json,os
+def photo(slot,alt,cls='',cap=''):
+    for ext in ('jpg','jpeg','webp','png'):
+        f='img/%s.%s'%(slot,ext)
+        if os.path.exists(os.path.join(OUT,f)):
+            c='<figcaption>%s</figcaption>'%cap if cap else ''
+            return '<figure class="photo %s"><img src="%s" alt="%s" loading="lazy" decoding="async">%s</figure>'%(cls,f,alt,c)
+    return ''
 
 ORG={"@context":"https://schema.org","@type":["Organization","ProfessionalService"],"@id":SITE+"/#org","name":"Export Out of India","alternateName":"Export Out of India by Conzapp","url":SITE+"/","logo":SITE+"/favicon.svg","description":"Export advisory for D2C brands and small exporters in India, from the team behind the CZTL export brand. Registrations, remittances, couriers, FTAs and first shipment support.","parentOrganization":{"@type":"Organization","name":"Conzapp Technologies LLP","address":{"@type":"PostalAddress","addressLocality":"Bhavnagar","addressRegion":"Gujarat","addressCountry":"IN"}},"areaServed":"IN","knowsAbout":["Export from India","IEC registration","AD code","Courier exports","EDPMS","FIRC","Free trade agreements","D2C exports","Amazon Global Selling"],"sameAs":[]}
 WEB={"@context":"https://schema.org","@type":"WebSite","@id":SITE+"/#site","url":SITE+"/","name":"Export Out of India","publisher":{"@id":SITE+"/#org"},"inLanguage":"en-IN"}
@@ -16,19 +23,13 @@ HOME_FAQ=[
 def index():
     body=f'''
 <section class="hero2"><div class="container">
-<div><span class="eyebrow">Export advisory for D2C brands and small exporters</span>
-<h1>Export out of India with people who <em>actually export.</em></h1>
-<p class="lead">We are exporters first. Our own brand sells to buyers in the United States, Europe, the United Kingdom, Australia and Asia through Amazon, Etsy, Walmart and Lazada. We help D2C companies and small exporters do the same, without the registration, banking and reconciliation mistakes that stall most first shipments.</p>
+<div><span class="eyebrow">For D2C brands exporting for the first time</span>
+<h1>Selling abroad for the first time? Start in the right order.</h1>
+<p class="lead">Exporting is not domestic shipping at a bigger scale. It is a chain of registrations, bank approvals, customs filings and payment reconciliation, each depending on the last. We are working exporters who guide first timers through it.</p>
 <div class="btn-row"><a class="btn btn-primary" href="signin.html#create">Create a free account</a><a class="btn btn-ghost-light" href="start-exporting.html">Read the Start Exporting guide</a></div>
-<div class="trust"><span>Run by working exporters</span><span>Registrations to reconciliation</span><span>FTA aware</span></div></div>
-<aside class="glass" aria-label="Agreements in force">
-<h3>Agreements in force</h3>
-<div class="row"><div><b>EFTA TEPA</b><small>Switzerland, Norway, Iceland, Liechtenstein</small></div><span>1 Oct 2025</span></div>
-<div class="row"><div><b>Oman CEPA</b><small>Gulf gateway</small></div><span>1 Jun 2026</span></div>
-<div class="row"><div><b>UK CETA</b><small>Comprehensive economic and trade agreement</small></div><span>15 Jul 2026</span></div>
-<div class="row"><div><b>New Zealand FTA</b><small>Duty free access to 100% of NZ tariff lines</small></div><span>20 Oct 2026</span></div>
-<div class="row"><div><b>EU FTA</b><small>Concluded. Signing scheduled 16 Dec 2026</small></div><span>Pending</span></div>
-</aside></div></section>
+<div class="trust"><span>Run by working exporters</span><span>Amazon, Etsy, Walmart, Lazada</span><span>FTA aware</span></div></div>
+<aside aria-label="Before your first parcel">{photo('hero','Packing an export parcel for an overseas customer','hero-ph')}
+<div class="firstlist"><h3>Before your first parcel</h3><ol><li>IEC from DGFT, GST and LUT</li><li>Current account and AD code linked at the port</li><li>Courier or freight route, and customs filing</li><li>Destination duty, labelling and product rules</li><li>Payment realised and shipment closed in EDPMS</li></ol></div></aside></div></section>
 
 <section class="alt"><div class="container">
 <p class="statement rv">India exports <em>$441.78 billion</em> of goods, yet cross border e-commerce is still a sliver of it. The gap is not demand. It is <em>know how.</em></p>
@@ -40,6 +41,20 @@ def index():
 <div class="stat"><b>0.9 to 1.1%</b><span>Share of e-commerce in merchandise exports, FY23</span><small>Source: EY and ASSOCHAM</small></div>
 <div class="stat"><b>9 months</b><span>Window to realise export proceeds</span><small>Source: Amazon India export guide</small></div>
 </div></div></section>
+
+<section><div class="container">
+<div class="sec-head rv"><span class="eyebrow">The real complexity</span><h2>Exporting is a chain, and every link has its own regulator.</h2><p>Six parties touch your first shipment: DGFT, your GST office, your bank, customs, the RBI payment system and the destination country. A mistake at any link shows up later, usually at the payment stage.</p></div>
+<div class="table-wrap rv"><table class="cmap"><thead><tr><th>Stage</th><th>Who decides</th><th>What makes it hard</th></tr></thead><tbody>
+<tr><td>Register</td><td>DGFT, GST office</td><td>IEC, GST and LUT must line up with your bank and your invoices, or refunds and filings fail later.</td></tr>
+<tr><td>Bank</td><td>AD bank, RBI</td><td>The AD code has to be linked at the port. Small and new exporters report banks delaying or declining it.</td></tr>
+<tr><td>Ship</td><td>Customs, courier</td><td>Parcels follow the courier export route, cartons follow shipping bill rules. Wrong route, wrong paperwork.</td></tr>
+<tr><td>Get paid</td><td>RBI, your bank</td><td>Proceeds are due within 9 months. Marketplace and intermediary payouts rarely match a single shipping bill.</td></tr>
+<tr><td>Close</td><td>RBI EDPMS</td><td>Every shipping bill must be matched to a remittance and closed. Open entries bring bank queries.</td></tr>
+<tr><td>Destination</td><td>Foreign customs</td><td>Duty, labelling and product rules abroad often cost more than the tariff. Foreign warehouse stock has a 15 month window.</td></tr>
+<tr><td>Keep records</td><td>Regulators</td><td>Export records are kept for 7 years. Returns and refunds need their own paperwork.</td></tr>
+</tbody></table></div>
+<p class="warnline rv">The rules are manageable. Doing them in the wrong order is what costs first time exporters months.</p>
+</div></section>
 
 <section class="alt"><div class="container">
 <div class="sec-head rv"><span class="eyebrow">Who we work with</span><h2>Built for two kinds of exporter.</h2></div>
@@ -195,6 +210,8 @@ AB_FAQ=[
 ("Are you a law firm or a CA firm?","No. We are practising exporters who advise on process. For legal or tax opinions we recommend you work with a qualified professional."),
 ]
 def about():
+    ph=''.join([photo('about-1','Our team packing orders for export','',''),photo('about-2','Export parcels ready for the courier','',''),photo('about-3','Our products shipped to customers abroad','','')])
+    abt='<section><div class="container"><div class="photos rv">%s</div></div></section>'%ph if ph else ''
     body=hero_page('About us','We began where you are.','Export Out of India is built on the CZTL journey: from a small exporter in a small district to a global D2C brand.')
     body+=f'''
 <section><div class="container"><div class="split">
@@ -203,7 +220,7 @@ def about():
 <p>Slowly we expanded our exports across the world. Along the way we stopped being only a supplier and built a global brand of our own D2C products, CZTL. Today we sell directly to customers through Amazon, Etsy, Lazada, Walmart and other marketplaces globally.</p></div>
 <div class="card rv"><h3>Where we sell today</h3><ul class="ticks"><li>Amazon</li><li>Etsy</li><li>Walmart</li><li>Lazada</li><li>Other global marketplaces</li></ul></div>
 </div></div></section>
-<section class="alt"><div class="container"><div class="sec-head rv"><span class="eyebrow">The hard part</span><h2>Closing EDPMS, and taking on the rules.</h2></div>
+{abt}<section class="alt"><div class="container"><div class="sec-head rv"><span class="eyebrow">The hard part</span><h2>Closing EDPMS, and taking on the rules.</h2></div>
 <div class="grid g2">
 <div class="card rv"><h4>Closing EDPMS was difficult</h4><p>Matching every shipping bill to an inward remittance sounds simple. In practice payments arrive through marketplaces and intermediaries, in different currencies, in parts and with different references. Open entries brought bank queries. We worked through them shipment by shipment and built a reconciliation routine that keeps entries closing.</p></div>
 <div class="card rv"><h4>The rules were complicated</h4><p>Export payment rules were heavy for a business shipping small parcels. We raised the practical difficulties with RBI and worked with them toward simpler processes for small value exports. Those lessons are built into how we advise today.</p></div>

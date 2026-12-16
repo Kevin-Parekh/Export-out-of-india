@@ -1,7 +1,7 @@
 from base import *
 
 ART='''<svg class="hero-art" viewBox="0 0 560 440" role="img" aria-label="Network of export routes from India to global markets">
-<defs><radialGradient id="g" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#E2BE7A" stop-opacity=".35"/><stop offset="1" stop-color="#E2BE7A" stop-opacity="0"/></radialGradient></defs>
+<defs><radialGradient id="g" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#C9B88F" stop-opacity=".35"/><stop offset="1" stop-color="#C9B88F" stop-opacity="0"/></radialGradient></defs>
 <circle cx="330" cy="270" r="120" fill="url(#g)"/>
 <path class="arc" d="M330 270 C300 150 200 110 110 120"/>
 <path class="arc" d="M330 270 C320 170 290 110 250 84"/>
@@ -11,7 +11,7 @@ ART='''<svg class="hero-art" viewBox="0 0 560 440" role="img" aria-label="Networ
 <path class="arc" d="M330 270 C350 300 360 340 380 390"/>
 <path class="arc" d="M330 270 C290 250 200 230 150 200"/>
 <g class="node"><circle cx="110" cy="120" r="5"/><circle cx="250" cy="84" r="5"/><circle cx="470" cy="110" r="5"/><circle cx="90" cy="250" r="5"/><circle cx="490" cy="340" r="5"/><circle cx="380" cy="390" r="5"/><circle cx="150" cy="200" r="5"/></g>
-<circle class="origin" cx="330" cy="270" r="10"/><circle cx="330" cy="270" r="20" fill="none" stroke="#E2BE7A" stroke-opacity=".5"/>
+<circle class="origin" cx="330" cy="270" r="10"/><circle cx="330" cy="270" r="20" fill="none" stroke="#C9B88F" stroke-opacity=".5"/>
 <text x="318" y="304">INDIA</text><text x="84" y="108">USA</text><text x="236" y="70">UK</text><text x="452" y="96">EU</text><text x="52" y="272">CANADA</text><text x="476" y="364">AUSTRALIA</text><text x="364" y="414">NZ</text><text x="124" y="188">GULF</text>
 </svg>'''
 

@@ -92,16 +92,26 @@ export async function getUser(context) {
   return row || null;
 }
 
-// Reject cross site POSTs (cookies are SameSite=Lax as well).
+// Reject cross site POSTs: require a same-origin Origin header, or a browser same-origin signal.
 export function sameOrigin(request) {
   const origin = request.headers.get('origin');
-  if (!origin) return true;
-  try { return new URL(origin).host === new URL(request.url).host; } catch { return false; }
+  if (origin) {
+    try { return new URL(origin).host === new URL(request.url).host; } catch { return false; }
+  }
+  const sfs = request.headers.get('sec-fetch-site');
+  return sfs === 'same-origin' || sfs === 'none';
 }
 export async function readJson(request) {
   const ct = request.headers.get('content-type') || '';
   if (!ct.includes('application/json')) return null;
-  try { return await request.json(); } catch { return null; }
+  const len = parseInt(request.headers.get('content-length') || '0', 10);
+  if (len > 20000) return null;
+  try {
+    const text = await request.text();
+    if (text.length > 20000) return null;
+    const v = JSON.parse(text);
+    return v && typeof v === 'object' && !Array.isArray(v) ? v : null;
+  } catch { return null; }
 }
 export async function rateLimit(db, key, limit, windowSec) {
   const now = Math.floor(Date.now() / 1000);

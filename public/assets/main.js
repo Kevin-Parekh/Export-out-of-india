@@ -50,7 +50,7 @@
     sel.addEventListener('change',function(){
       var r=D[sel.value];
       if(!r){out.innerHTML='<p>Select a destination to see agreement status and what to do next.</p>';return;}
-      out.innerHTML='<h4></h4><p><strong>Status:</strong> <span class="s"></span></p><p class="a"></p><p><a href="contact.html" style="color:#E2BE7A">Ask us to check your HS code</a></p>';
+      out.innerHTML='<h4></h4><p><strong>Status:</strong> <span class="s"></span></p><p class="a"></p><p><a href="contact.html" style="color:#C9B88F">Ask us to check your HS code</a></p>';
       out.querySelector('h4').textContent=r.t;
       out.querySelector('.s').textContent=r.s;
       out.querySelector('.a').textContent=r.a;

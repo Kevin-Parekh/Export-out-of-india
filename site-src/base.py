@@ -3,7 +3,7 @@ OUT=os.path.join(os.path.dirname(os.path.abspath(__file__)),'..','public')
 SITE='https://exportoutofindia.com'
 REVIEWED='16 December 2026'
 NAV=[('Start Exporting','start-exporting.html'),('Services','services.html'),('FTA Tracker','fta-tracker.html'),('Markets','markets.html'),('Resources','resources.html'),('About','about.html')]
-LOGO='''<svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#0A1A2F"/><circle cx="26" cy="38" r="5" fill="#E2BE7A"/><path d="M26 38 C30 18 44 14 54 16" fill="none" stroke="#E2BE7A" stroke-width="3.5" stroke-linecap="round"/><path d="M47 9l8 7-9 5" fill="none" stroke="#E2BE7A" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/></svg>'''
+LOGO='''<svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#14161A"/><circle cx="26" cy="38" r="5" fill="#C9B88F"/><path d="M26 38 C30 18 44 14 54 16" fill="none" stroke="#C9B88F" stroke-width="3.5" stroke-linecap="round"/><path d="M47 9l8 7-9 5" fill="none" stroke="#C9B88F" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/></svg>'''
 
 def head(title,desc,fname,extra=''):
     url=SITE+('/' if fname=='index.html' else '/'+fname[:-5])
@@ -21,11 +21,11 @@ def head(title,desc,fname,extra=''):
 <meta property="og:title" content="{full}">
 <meta property="og:description" content="{desc}">
 <meta property="og:url" content="{url}">
-<meta name="theme-color" content="#0A1A2F">
+<meta name="theme-color" content="#14161A">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,500;8..60,600;8..60,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/style.css">
 {extra}
 </head>
