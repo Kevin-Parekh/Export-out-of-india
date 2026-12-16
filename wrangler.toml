@@ -1,0 +1,10 @@
+name = "export-out-of-india"
+compatibility_date = "2024-11-01"
+pages_build_output_dir = "./public"
+
+# Create the database first:  npx wrangler d1 create eoi-db
+# then paste the database_id it prints below.
+[[d1_databases]]
+binding = "DB"
+database_name = "eoi-db"
+database_id = "6e48fac8-6ba1-4160-8878-3d5a5bbb2fb3"

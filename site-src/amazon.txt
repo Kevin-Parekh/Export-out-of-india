@@ -1,0 +1,558 @@
+                                                                                                                Register to export
+
+
+
+
+GLOBAL SELLING BLOG
+
+
+
+Export procedure and
+documentation:
+Complete guide
+Exporting your products can be simple with the right
+information. Learn about the export procedures and
+documentation to help you start selling internationally.
+
+July 31, 2026 | 10 min read
+
+
+
+
+Ready to start exporting from India?
+
+
+     Register now
+
+
+
+
+                                       India is one of the world's fastest-growing export economies, with manufacturers and
+                                       D2C brands reaching new buyers across global markets every year. In FY 2025-26,
+                                       India's merchandise exports reached $441.78 billion.¹ Behind every successful
+                                       shipment is a well-executed export procedure, covering registrations,
+                                       documentation, customs filings, and payment formalities.
+
+
+                                       If you're planning to export from India, this article walks you through each step in the
+                                       process. It covers everything from initial registration to post-shipment formalities,
+                                       helping you stay compliant and ship with confidence.
+
+
+
+
+                                             Key takeaways:
+
+                                             ● The export procedure is a structured compliance process for shipping
+                                             goods internationally.
+
+                                             ● It covers registration, documentation, customs clearance, and
+                                             payment realisation.
+
+                                             ● The main authorities involved in the entire export process are DGFT,
+                                             CBIC and RBI.
+
+                                             ● Key export documents include commercial invoice, packing list,
+                                             shipping bill, and transport document.
+      ● Unlike traditional cargo exports processed at seaports, e-commerce
+                                                                     Register to export
+      exports use courier mode with faster clearance via ECCS.
+
+
+
+
+Export procedure and
+documentation overview
+To export goods from India, most businesses typically follow this five-step flow:
+business registration and IEC issuance, pre-shipment preparation, documentation
+and customs filing, customs clearance, and payment.
+
+At every step, having the right export documentation is crucial for seamless
+movement. Key documents include the commercial invoice, packing list, shipping bill,
+and transport record. These documents establish the legal basis of the transaction,
+enable customs valuation and clearance, support payment collection, and allow
+exporters to claim incentives like RoDTEP or Duty Drawback. Inaccurate or incomplete
+documents can cause customs delays, payment holds, or rejection of incentive
+claims.
+
+The process for e-commerce exports varies slightly due to differences in mode,
+volume, and platform support. If you are shipping via courier, you’re required to
+submit electronic declarations, while traditional cargo relies on full shipping
+documentation just as regular exports.
+
+
+
+
+             Did you know?
+
+       Amazon Global Selling integrates logistics, documentation, and
+       payments and connects sellers to export specialists through the
+       Service Provider Network (SPN), making the process more manageable
+       for first-time exporters.
+
+
+
+
+Governing authorities involved in
+exports
+To streamline varied processes in each step of exports, the government has
+established trade bodies and regulatory departments. Some of the key institutions
+and authorities involved in exports are:
+
+
+1. Directorate General of Foreign Trade
+(DGFT):
+Directorate General of Foreign Trade is the principal governing body that formulates
+and regulates import-export policies in the country. It also issues IEC and other
+certificates to exporters.
+
+
+2. Federation of Import Export
+Organisations (FIEO):
+Federation of Export Organisations is the apex body that governs all Export
+Promotion Councils (EPCs) set up for different categories of export products and
+services.
+3. Central Board of Indirect Taxes and
+                                     Register to export
+Customs (CBIC):
+Central Board of Indirect Taxes and Customs is a part of the Department of Revenue,
+Ministry of Finance, which regulates policies regarding customs, excise duties,
+Central Goods and Services Tax (CGST) and Integrated Goods and Services Tax (IGST).
+The Indian Customs Electronic Gateway (ICEGATE) is the national portal of the CBIC.
+
+
+4. Export Inspection Council:
+Export Inspection Council is a government body that tests and certifies export
+products. It also encourages Indian manufacturers and exporters to implement the
+best quality management systems to produce quality products according to
+international standards.
+
+
+5. Reserve Bank of India (RBI):
+The Reserve Bank of India regulates all foreign exchange matters related to exports
+under the Foreign Exchange Management Act (FEMA). This act requires exporters to
+repatriate export payments to India within nine months through RBI-authorised
+banks.2
+
+
+These banks also issue the electronic Foreign Inward Remittance Certificate (e-FIRC)
+via the Export Data Processing and Monitoring System (EDPMS), serving as official
+proof of payment realisation.
+
+
+
+Export procedure in India: Step-by-
+step guide
+The export procedure in India follows a structured journey involving defined steps
+and processes. The following is an overview of some of the key stages:
+
+
+Step 1: Set up and register your business
+Register a legal business entity and open a foreign-exchange-enabled current
+account. Apply for an Importer Exporter Code (IEC) on the DGFT portal and obtain a
+Registration-Cum-Membership Certificate (RCMC) from the relevant Export
+Promotion Council. You’ll also need to register your Authorised Dealer (AD) Code on
+ICEGATE before your first shipment.
+
+
+Step 2: Secure orders, verify compliance
+Research your target market and verify import regulations of the destination country,
+labelling requirements, and restricted product categories. If your product falls under
+government-restricted or dual-use categories, obtain an export license from DGFT
+before proceeding.
+
+
+Step 3: Goods, packaging, and inspection
+Manufacture or source goods as per requirements. Arrange pre-shipment inspection
+if required by the buyer or importing country. Package goods as per international
+standards. Obtain product-specific certificates and arrange cargo insurance.
+
+
+Step 4: Arrange logistics and shipping
+Choose a shipping mode based on volume, value, and urgency: courier for e-
+commerce shipments, air freight for time-sensitive cargo, or sea freight for large
+volumes. Amazon Global Selling sellers can use Fulfillment by Amazon (FBA) for end-
+to-end fulfillment support or Merchant Fulfilled Network (MFN) for self-managed
+shipping.
+Step 5: File documents and shippingRegister
+                                    bill to export
+Prepare the commercial invoice and packing list with matching values, HS codes, and
+descriptions. A mismatch between the two is a common cause of customs queries.
+After that, file the shipping bill for export electronically on ICEGATE using your IEC and
+AD Code and select your applicable export scheme when filing.
+
+Step 6: Customs clearance and shipment
+ICEGATE processes your shipping bill. Customs either inspects or clears the
+consignment facelessly, then issues the Let Export Order (LEO), completing customs
+clearance for exports. Hand goods over to the carrier and obtain your Air Waybill, Bill
+of Lading, or Courier Receipt as proof of shipment.
+
+Step 7: Realise payment and forex filing
+Submit export documents to your authorised dealer bank for payment collection.
+Exporters must repatriate proceeds within nine months from the date of shipment
+under RBI's FEMA framework, and non-compliance can result in penalties. Your bank
+then issues the e-FIRC through EDPMS as proof of realisation.
+
+Step 8: Claim incentives, keep records
+Claim applicable incentives such as RoDTEP or Duty Drawback through ICEGATE or the
+DGFT portal after shipping. Maintain all commercial documents, customs filings, bank
+advices, and e-FIRCs for a minimum of seven years to support GST audits, customs
+verification, and future incentive claims.3
+
+
+
+What is export documentation
+procedure?
+Following the export documentation procedure correctly is important to obtain
+customs clearance quickly and payment receipts without any disputes. Below are
+some key steps for you to consider:
+
+
+Step 1: Create a compliant product listing
+Before any order arrives, create a product listing on the platform. Select the correct
+HS code, write an accurate product description, and confirm the destination country
+allows import of your product category. Ensure the listing complies with both
+platform requirements and the importing country's labeling and safety regulations.
+
+
+Step 2: Confirm product compliance
+Once a buyer places an order, you receive a platform notification to fulfill it. Check
+whether your product meets all the compliance criteria required by the origin (India)
+and destination country. Obtain the required product compliance certificates and
+licenses.
+
+
+Common examples include:
+● Food products: FSSAI export certificate
+● Agricultural produce: Phytosanitary certificate from the Directorate of Plant
+Protection, Quarantine and Storage (DPPQS)
+● Chemicals: Material Safety Data Sheet (MSDS)
+● Goods for European markets: CE compliance documentation
+
+
+Related read: Product compliance guide for Amazon sellers
+
+
+Step 3: Prepare the commercial invoice
+Prepare the commercial invoice with all mandatory fields: exporter and buyer details,
+                                                                          Register
+product description, HS code, quantity, unit price, total value, applicable         to export
+                                                                            Incoterms,
+and payment terms. Customs authorities in both the exporting and importing
+countries use it for clearance, valuation, and duty assessment.
+
+
+Step 4: Prepare the packing list
+The packing list must align with the commercial invoice in product descriptions and
+declared values. Include package count, gross and net weights, dimensions, and box
+markings. Freight forwarders, customs authorities, and insurance providers all rely
+on this document to verify, inspect, and process the shipment.
+
+
+Step 5: Generate shipping bill
+File the shipping bill on the ICEGATE portal using your IEC and registered AD Code.
+Select the applicable export incentive scheme, such as RoDTEP or Duty Drawback, at
+this stage. For courier mode shipments, file a Courier Shipping Bill under the
+applicable electronic declaration regulations.
+
+Step 6: Obtain the transport document
+After customs grants the Let Export Order (LEO) and the goods are handed over to the
+carrier, collect the transport document. For air shipments, this is the Air Waybill. For
+sea freight, it is the Bill of Lading. Both serve as the carrier's receipt and proof of
+shipment for the buyer and the bank.
+
+Step 7: Obtain a certificate of origin (if
+required)
+Some importing countries or trade agreements require a certificate of origin to
+confirm that your goods were manufactured in India. Obtain it from an authorised
+body such as the relevant Export Promotion Council, FIEO, or Chamber of Commerce.
+
+
+If India has a Free Trade Agreement with the destination country, an FTA-specific
+certificate of origin can help your buyer access reduced import duty rates.
+
+Step 8: Collect payment and obtain e-FIRC
+Present export documents to your authorised dealer bank for payment collection
+under the agreed method. For e-commerce sellers on Amazon Global Selling,
+payments are remitted automatically in INR. The bank issues the electronic FIRC via
+EDPMS as proof of payment realisation, which is required to claim RoDTEP, Duty
+Drawback, and other incentives.
+
+Step 9: Maintain export records
+Preserve all export documents, including commercial papers, customs filings, bank
+advices, regulatory certificates, and the e-FIRC, for a minimum of seven years. This is
+required for GST audits, customs verification, and incentive claims. If you are running
+an e-commerce business, maintain platform settlement reports alongside physical
+export records.
+
+
+
+Export documentation: Key
+documents required
+The table below captures some of the essential export documents required for
+shipping goods internationally from India:
+
+
+
+    Document                        Purpose                         Who issues it
+    Commercial          Records transaction value, HS code,           Register to export
+                                                                   Exporter
+                              and goods description
+       invoice
+
+
+    Packing list        Details package contents, weights,
+                                 and dimensions
+
+
+    Shipping bill          Authorizes export from India
+                                through ICEGATE
+
+
+  Air waybill or bill   Proof of shipment and contract of
+                                     carriage
+      of lading
+
+
+   Certificate of        Certifies Indian origin for import
+                                   tariff benefits
+        origin
+
+
+  Phytosanitary,        Confirms product compliance with
+                        destination requirements; required
+  FSSAI, or MSDS
+                          only for food, agricultural, and
+    certificate
+                            chemical product exports
+
+
+       e-FIRC               Confirms foreign exchange
+                            realization from the buyer
+
+
+The commercial invoice, packing list, shipping bill, and transport document are
+mandatory for all shipments; the certificate of origin and product-specific
+certificates depend on the destination country, applicable trade agreement, or
+product category.
+
+
+Related read: Export licenses and registrations
+
+
+
+E-commerce export procedure: How
+it differs
+Selling globally once meant large cargo shipments to wholesale buyers abroad. E-
+commerce has changed that, giving Indian businesses a direct line to end customers
+worldwide.
+
+
+The government's e-commerce export target of $200 billion by 2030 reflects just how
+significant this shift has become.4 Reaching that goal means following a distinct e-
+commerce export procedure, which differs from traditional cargo exports in shipping
+mode, customs filing, and logistics management.
+
+
+E-commerce shipments are handled via courier mode, governed by the Courier
+Imports and Exports (Electronic Declaration and Processing) Regulations, 2010. These
+allow simplified electronic declarations processed through the Express Cargo
+Clearance System (ECCS), offering faster customs clearance than standard cargo
+channels.
+
+
+As of April 1, 2026, CBIC also removed the ₹10 lakh per-consignment value cap on
+courier exports, making the courier mode viable for higher-value e-commerce
+shipments.5
+
+
+On Amazon Global Selling, sellers have two fulfillment options. Fulfillment by Amazon
+(FBA) handles end-to-end process from international logistics, customs coordination,
+and payments. MFN lets you manage shipping independently while accessing
+Amazon's discounted courier network.
+Learn more about Amazon fulfillment here.                                 Register to export
+
+
+
+What are the key stages of export
+procedure?
+The export procedure comprises four broad stages, which provide a useful
+framework for planning and tracking the entire operation:
+
+
+1. Registration Stage
+The registration stage is where it all begins. It covers all regulatory formalities you
+must complete before exporting the first shipment. This includes IEC registration
+with DGFT, RCMC from the relevant Export Promotion Council, and AD Code
+registration on ICEGATE.
+
+
+2. Pre-shipment stage
+The pre-shipment stage begins once your buyer places an export order. It covers
+order processing, production or sourcing, quality inspection, packaging, labelling, and
+documentation preparation. Here, you’ll also need to file the shipping bill on ICEGATE.
+
+
+3. Shipment stage
+The shipment stage covers the physical dispatch of goods. Customs examines or
+clears the consignment, issues the Let Export Order (LEO), and the exporter hands the
+goods over to the carrier with the relevant transport document.
+
+
+4. Post-shipment stage
+The post-shipment stage includes collecting payment through the banking system,
+EDPMS reporting, and e-FIRC issuance. Claiming applicable incentives and
+maintaining complete export records are also important obligations covered in this
+stage.
+
+
+
+Conclusion
+The export procedure in India involves a series of structured steps, from business
+registration and documentation to order processing, logistics coordination, and
+compliance with foreign exchange regulations.
+
+
+Each stage requires careful attention to detail. This covers identifying the right
+markets and buyers, preparing export-ready goods, managing customs formalities,
+and completing all required documents accurately. By following these procedures,
+exporters can minimise risks and build a foundation for smooth international
+transactions.
+
+
+If you're looking to export via e-commerce, Amazon Global Selling connects you to
+customers across more than 18 global marketplaces and supports you with
+documentation, logistics, and compliance at every step.
+
+                                    Register now
+
+
+
+
+           Frequently Asked Questions
+                                          What is SBLC in banking?                                                              Register to export
+
+                                          A Standby Letter of Credit (SBLC) is a bank-backed payment guarantee that activates
+                                          only when a buyer defaults on payment. Unlike a standard Letter of Credit, the bank
+                                          does not intervene for routine delays or shipment issues.
+
+
+
+                                          What is BRC in export?
+
+
+                                          BRC is a Bank Realization Certificate issued by the banks as a receipt of the payment
+                                          against export by the exporter. FTP allows various benefits to the BRC holders.
+
+
+
+                                          What are the export documents required to sell internationally?
+
+
+                                          Required export documents vary by product category and destination country.
+                                          Amazon Global Selling guides you through key requirements and connects you with
+                                          experts through Export Navigator to help you obtain the right documentation.
+
+
+
+                                          What is FIRC and why is it needed after export?
+
+
+                                          A Foreign Inward Remittance Certificate (FIRC) is issued by an authorised dealer bank
+                                          confirming receipt of foreign currency payment. Exporters need it to satisfy RBI's
+                                          FEMA repatriation requirements and to claim export incentives such as RoDTEP and
+                                          Duty Drawback.
+
+
+
+                                          What is the role of DGFT in the export procedure?
+
+
+                                          The DGFT formulates India's Foreign Trade Policy and issues key export
+                                          authorisations, including the IEC, export licences, and RCMC. It also administers
+                                          export promotion schemes and sets the regulatory framework for all export
+                                          transactions.
+
+
+
+                                          How long does customs clearance take for exports from India?
+
+
+                                          On average, export customs clearance takes under four hours at air cargo complexes
+                                          and around 30 hours at seaports.6 Consignments routed without examination
+                                          through ICEGATE's Risk Management System are processed significantly faster.
+
+
+
+
+Published on May 25, 2022.
+Updated on July 31, 2026.
+
+Sources:
+1. https://www.pib.gov.in/PressReleasePage.aspx?PRID=2252272&lang=1&reg=3
+2. https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=10395
+3. https://taxinformation.cbic.gov.in/content/html/tax_repository/gst/acts/2017_CGST_act/active/chapter8/section36_v1.00.html
+4. https://www.outlookbusiness.com/economy-and-policy/india-sets-200-billion-expansion-target-in-ecommerce-exports-by-2030
+5. https://www.pib.gov.in/PressReleasePage.aspx?PRID=2247313&reg=3&lang=2
+6. https://tfadatabase.org/en/uploads/thematicdiscussiondocument/india_national-time-release-study-2022.pdf
+                                                                                                                                             Register to export
+
+
+
+
+   Sell across the
+   world through
+   Amazon Global
+        Selling
+     Ready to start exporting from      Want to learn about Amazon Global
+                  India?                              Selling?
+
+
+          Register now                          Here's your
+                                                  guide
+
+
+
+
+Disclaimer: Whilst Amazon Seller Services Private Limited ("Amazon") has used reasonable endeavours in compiling the information provided, Amazon provides
+no assurance as to its accuracy, completeness or usefulness or that such information is error-free. In certain cases, the blog is provided by a third-party seller
+and is made available on an "as-is" basis. Amazon hereby disclaims any and all liability and assumes no responsibility whatsoever for consequences resulting
+from use of such information. Information provided may be changed or updated at any time, without any prior notice. You agree to use the information, at your
+own risk and expressly waive any and all claims, rights of action and/or remedies (under law or otherwise) that you may have against Amazon arising out of or in
+connection with the use of such information. Any copying, redistribution or republication of the information, or any portion thereof, without prior written consent
+of Amazon is strictly prohibited.
+
+
+
+
+                                Sitemap      Confidentiality     Terms of Use      Cookies
+                                                                                                                © 2026 Amazon.com, Inc. or its affiliates. All rights
+                                                  Policy
+                                                                                                                                     reserved
+
+
+
+
+BACK TO TOP
+
+Export procedure and
+documentation
+overview
+
+Governing authorities
+involved in exports
+
+Step-by-step export
+procedure in India
+
+What is export
+documentation
+procedure?
+
+Export documentation:
+Documents required
+
+E-commerce export
+procedure: How it
+differs
+

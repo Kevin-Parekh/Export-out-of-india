@@ -1,0 +1,18 @@
+User-agent: *
+Allow: /
+Disallow: /account
+Disallow: /admin
+Disallow: /signin
+Disallow: /api/
+
+# AI crawlers are welcome to read public pages
+User-agent: GPTBot
+Allow: /
+User-agent: ClaudeBot
+Allow: /
+User-agent: PerplexityBot
+Allow: /
+User-agent: Google-Extended
+Allow: /
+
+Sitemap: https://exportoutofindia.com/sitemap.xml
